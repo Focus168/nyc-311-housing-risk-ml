@@ -1,0 +1,13 @@
+*.csv
+*.csv.part
+*.parquet
+*.pkl
+*.joblib
+*.zip
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+nyc_311_filtered/
+data/
+outputs/
+models/
